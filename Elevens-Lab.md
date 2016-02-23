@@ -19,3 +19,19 @@
 2 They must be because cards because the only way jacks, kings and queens can be removed is by being paired with themselves.
 
 3 I would say no because the luck factor of this game is very high, and the player can not determine what card is below the card present.
+
+## Activity 7 Answers
+
+1 You would need a deck of cards to play the game of elevens, possibly named cards
+
+2 You would need a method to deal cards, shuffle cards, compare cards, determine if a card is compatible, a method to reset the deck and a method to determine if someone has either won or lost
+
+3 Yes it does
+
+4 a dealMyCards is located in the method newGame() and is also called when the board is created
+  b the two methods are: isLegal() and anotherPlayIsPossible()
+  c The indexes returned are 0, 1, 3, 6 and 7
+  d for (Integer k : cIndexes) {
+  System.out.print(board.cards[k].toString());
+  }
+  e the method anotherPlayIsPossible() would be used.
