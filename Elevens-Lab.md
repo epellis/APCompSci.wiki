@@ -28,10 +28,19 @@
 
 3 Yes it does
 
-4 a dealMyCards is located in the method newGame() and is also called when the board is created
+4
+  a dealMyCards is located in the method newGame() and is also called when the board is created
   b the two methods are: isLegal() and anotherPlayIsPossible()
   c The indexes returned are 0, 1, 3, 6 and 7
   d for (Integer k : cIndexes) {
   System.out.print(board.cards[k].toString());
   }
   e the method anotherPlayIsPossible() would be used.
+
+## Activity 8 Answers
+
+1 Each of these games contains a deck of cards and a board, and the overall goal of each game is identical: have the lowest amount of cards possible. However, some parts of the game such as the method that checks if a move is possible, or if the game was lost will need to be specific to each game because each game has slightly different rules.
+
+2 Variables are passed the Board class when it is initialized. Once this occurs, each specific game sends instance variables back up to the Board class to create a customized board for each game.
+
+3 All differences must be covered because they are not explicitly defined in the Boards class. Functions that do the same thing but have different limits must also be defined because they are not 100% identical for each game.
